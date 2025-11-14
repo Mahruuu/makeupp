@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maybelline New York</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    BE BOLD BE YOU
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero"></section>
+
+  <!-- PREFERENCES BAR -->
+  <section class="preferences">
+    Your Preferences:
+    <select>
+      <option>Select Skin Tone</option>
+      <option>Fair</option>
+      <option>Medium</option>
+      <option>Deep</option>
+    </select>
+    <select>
+      <option>Select Finish</option>
+      <option>Dewy</option>
+      <option>Matte</option>
+      <option>Natural</option>
+    </select>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <div class="category" onclick="showProducts('lips')">
+      <img src="side.png.png" alt="Lip Makeup">
+      <h3>Lip Makeup</h3>
+      <p>Discover creamy lipsticks and glosses in bold, lasting shades.</p>
+    </div>
+
+    <div class="category" onclick="showProducts('face')">
+      <img src="eye.png.png" alt="Face Makeup">
+      <h3>Face Makeup</h3>
+      <p>Foundations, powders, and blushes that perfect your look.</p>
+    </div>
+
+    <div class="category" onclick="showProducts('eyes')">
+      <img src="lip.png.png" alt="Eye Makeup">
+      <h3>Eye Makeup</h3>
+      <p>Mascaras and palettes to make your eyes truly captivating.</p>
+    </div>
+  </section>
+
+  <!-- PRODUCT SECTIONS (Hidden by default) -->
+  <section id="product-section">
+    <!-- FACE MAKEUP -->
+    <div id="face" class="product-list">
+      <h2>Face Makeup</h2>
+      <div class="product">
+        <img src="conc.png" alt="Concealer">
+        <p>Fit Me Concealer</p>
+      </div>
+      <div class="product">
+        <img src="found.png" alt="Foundation">
+        <p>SuperStay Foundation</p>
+      </div>
+    </div>
+
+    <!-- LIP MAKEUP -->
+    <div id="lips" class="product-list">
+      <h2>Lip Makeup</h2>
+      <div class="product">
+        <img src="ink.png" alt="Lipstick">
+        <p>SuperStay Matte Ink</p>
+      </div>
+      <div class="product">
+        <img src="lipfil.png" alt="Lip Gloss">
+        <p>Lifter Gloss</p>
+      </div>
+    </div>
+
+    <!-- EYE MAKEUP -->
+    <div id="eyes" class="product-list">
+      <h2>Eye Makeup</h2>
+      <div class="product">
+        <img src="masc.png" alt="Mascara">
+        <p>Sky High Mascara</p>
+      </div>
+      <div class="product">
+        <img src="nude.png" alt="Eyeshadow">
+        <p>Nudes of New York Palette</p>
+      </div>
+    </div>
+  </section>
+
+ <!-- JOIN OUR JOURNEY SECTION -->
+<section class="join-us">
+  <div class="join-container">
+    <h2>Be a Part of Our Journey</h2>
+    <p>Join our beauty community and never miss the latest trends, looks, and offers.</p>
+
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="source">How did you hear about us?</label>
+        <select id="source" name="source">
+          <option value="">Select an option</option>
+          <option value="social-media">Social Media</option>
+          <option value="friends">Friends</option>
+          <option value="ads">Advertisements</option>
+          <option value="others">Others</option>
+        </select>
+      </div>
+
+      <button type="submit">Join Now</button>
+    </form>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Maybelline New York — All Rights Reserved
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    function showProducts(category) {
+      document.querySelectorAll('.product-list').forEach(div => {
+        div.style.display = 'none';
+      });
+      document.getElementById(category).style.display = 'flex';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+header {
+  background-color: black(255, 255, 255);
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 15px;
+  font-size: 1.6em;
+  letter-spacing: 2px;
+}
+
+.hero {
+  background: url("cover\ photo.png") center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  text-shadow: 0 2px 6px rgba(255, 255, 255, 0.925);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+
+.preferences {
+  text-align: center;
+  margin: 30px;
+}
+
+.preferences select {
+  margin: 10px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #000000;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 40px 20px;
+}
+
+.category {
+    font-family: 'Playfair Display', serif;
+    color: azure;
+  background: rgb(0, 0, 0);
+  border: #000000;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 260px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.category:hover {
+  transform: scale(1.05);
+}
+
+.category img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.product-list {
+  display: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 20px;
+  text-align: center;
+}
+
+.product {
+  width: 200px;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+footer {
+  text-align: center;
+  background: black;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* --- ELEGANT DARK FORM SECTION --- */
+.join-us {
+  background-color: #000; /* Deep black background */
+  color: #f4f4f4;
+  text-align: center;
+  padding: 80px 20px;
+  border-top: 1px solid #a94c68; /* Soft rose border */
+}
+
+.join-container {
+  background: rgba(255, 255, 255, 0.05); /* Subtle glassy look */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.1);
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 50px 40px;
+  backdrop-filter: blur(5px);
+  text-align: left;
+}
+
+.join-us h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2em;
+  color: #f5b7c7; /* soft rose pink */
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.join-us p {
+  font-family: 'Poppins', sans-serif;
+  color: #ccc;
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: #ddd;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.05);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1em;
+  color: #f4f4f4;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #f5b7c7;
+  box-shadow: 0 0 6px rgba(85, 83, 83, 0.4);
+  outline: none;
+}
+
+.join-us button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #a94c68, #d46a8a);
+  color: #fff;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+  margin-top: 10px;
+}
+
+.join-us button:hover {
+  background: linear-gradient(90deg, #d46a8a, #f5b7c7);
+  box-shadow: 0 4px 15px rgba(212, 106, 138, 0.3);
+}
